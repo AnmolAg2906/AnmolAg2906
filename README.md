@@ -18,15 +18,15 @@
 
 ---
 
-## 🧑‍💻 About me
+##  About me
 
 I'm a software engineer who loves turning real business problems into working products, combining solid engineering, AI, and product thinking.
 
 **What I'm building right now**
 
-- 🎓 **ASquare HCM**: an LMS + HR + content hub platform for corporate onboarding and upskilling
-- 🧪 **Complaint-to-Test-to-SHIP**: a product management platform for B2B AI companies, turning customer complaints into tests and shipped fixes
-- 🛵 **Routewise**: dispatch-to-doorstep delivery dispatch and live tracking platform for quick commerce
+-  **ASquare HCM**: an LMS + HR + content hub platform for corporate onboarding and upskilling
+-  **Complaint-to-Test-to-SHIP**: a product management platform for B2B AI companies, turning customer complaints into tests and shipped fixes
+-  **Routewise**: dispatch-to-doorstep delivery dispatch and live tracking platform for quick commerce
 
 **What I'm exploring**
 
