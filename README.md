@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Anmol Agrawal👋</h1>
 
-<p align="center"><b>Engineer · Product Builder </b></p>
+<p align="center"><b>Engineer · Product Builder · Product Manager </b></p>
 <p align="center"><i>Curious engineer building products, scaling them to millions of users, and driving real business value.</i></p>
 
 <p align="center">
