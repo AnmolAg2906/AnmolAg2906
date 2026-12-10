@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://yourwebsite.com">Website</a> ·
   <a href="https://github.com/AnmolAg2906">GitHub</a> ·
-  <a href="https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/aa-anmolagrawal/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/aa-anmolagrawal/">LinkedIn</a> ·
   <a href="https://x.com/yourhandle">X</a>
 </p>
 
@@ -25,7 +25,7 @@ I'm a software engineer who loves turning real business problems into working pr
 **What I'm building right now**
 
 -  **ASquare HCM**: an LMS + HR + content hub platform for corporate onboarding and upskilling
--  **Complaint-to-Test-to-SHIP**: a product management platform for B2B AI companies, turning customer complaints into tests and shipped fixes
+-  **Complaint-to-Test-to-SHIP**: A product management platform for B2B AI companies, turning customer complaints into tests and shipped fixes
 -  **Routewise**: dispatch-to-doorstep delivery dispatch and live tracking platform for quick commerce
 
 **What I'm exploring**
