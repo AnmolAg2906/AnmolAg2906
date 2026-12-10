@@ -56,5 +56,5 @@ I'm a software engineer who loves turning real business problems into working pr
 
 ## 📫 Let's connect
 
-- 📧 yourname@email.com
+- 📧 anmolagrawal2906@gmail.com
 - 💼 [LinkedIn](https://linkedin.com/in/aa-anmolagrawal)
